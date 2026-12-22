@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "cargo_lock_sha256": "de9960d96926c3daeb77b150b369dade6c6fecf0d9724c3cc16d19bce56af70b",
+  "cargo_lock_sha256": "a24bbf6220c9d915f28403e4bb4b343d2fda7e6159ba31a0f6b42014d9b42344",
   "scope": "All external crates resolved by locked workspace metadata, including build-only dependencies; complete Rust standard-library notices for the pinned release.",
   "packages": [
     {
@@ -297,8 +297,8 @@
       "name": "zclap",
       "version": "0.1.5",
       "license": "MIT",
-      "source": "git+https://github.com/LIghtJUNction/zclap.git#92717ec94a014bc4c3cc94416df0f0cdecc681d8",
-      "url": "https://github.com/LIghtJUNction/zclap/tree/92717ec94a014bc4c3cc94416df0f0cdecc681d8",
+      "source": "git+https://github.com/LIghtJUNction/zclap.git#77a266e02e2a2cc62bfcb5bb14fbc9f50a0a4fc8",
+      "url": "https://github.com/LIghtJUNction/zclap/tree/77a266e02e2a2cc62bfcb5bb14fbc9f50a0a4fc8",
       "files": [
         {
           "source_path": "LICENSE",
